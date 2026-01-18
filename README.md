@@ -1,2 +1,17 @@
-# my-first-project-resume-project-portfolio-project
-This is my first GitHub project created to learn GitHub basics.
+# My First GitHub Project
+
+## About Me
+I am a beginner learning GitHub and version control.
+This repository is created as my first project.
+
+## Skills
+- Basic GitHub
+- Resume Building
+- Learning Programming
+
+## Purpose
+This project demonstrates my ability to:
+- Create a GitHub repository
+- Edit files on GitHub
+- Maintain project documentation
+
